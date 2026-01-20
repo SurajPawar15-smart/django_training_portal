@@ -1,0 +1,12 @@
+{% extends 'academy/base.html' %}
+{% block content %}
+
+<h4>Are you sure you want to delete "{{ object }}"?</h4>
+
+<form method="post">
+    {% csrf_token %}
+    <button class="btn btn-danger">Yes, Delete</button>
+    <a href="javascript:history.back()" class="btn btn-secondary">Cancel</a>
+</form>
+
+{% endblock %}

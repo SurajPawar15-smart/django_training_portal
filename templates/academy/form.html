@@ -1,0 +1,13 @@
+{% extends 'academy/base.html' %}
+{% block content %}
+
+<h3>{{ title }}</h3>
+
+<form method="post" enctype="multipart/form-data" class="card p-4 shadow">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button class="btn btn-success">Save</button>
+    <a href="javascript:history.back()" class="btn btn-secondary">Cancel</a>
+</form>
+
+{% endblock %}
